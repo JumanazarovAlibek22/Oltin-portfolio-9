@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Oltin Sahifa</title>
+  <meta name="description" content="Professional portfolio — zamonaviy va chiroyli oltin dizayn bilan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── Cursor ─── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ─── Particles ─── -->
+  <canvas id="particles" class="particles-canvas"></canvas>
+
+  <!-- ─── Navbar ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-text">PORTFOLIO</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+      <li><a href="#about" class="nav-link">Men haqimda</a></li>
+      <li><a href="#skills" class="nav-link">Ko'nikmalar</a></li>
+      <li><a href="#projects" class="nav-link">Loyihalar</a></li>
+      <li><a href="#contact" class="nav-link">Aloqa</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menyuni ochish">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-ring ring-1"></div>
+    <div class="hero-bg-ring ring-2"></div>
+    <div class="hero-bg-ring ring-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">✦ Xush kelibsiz ✦</div>
+      <h1 class="hero-title">
+        <span class="line-1">Men</span>
+        <span class="line-2 gold-gradient">Sardor Toshmatov</span>
+        <span class="line-3">Full-Stack Developer</span>
+      </h1>
+      <p class="hero-desc">
+        Zamonaviy, tez va chiroyli veb-ilovalar yaratuvchi. <br/>
+        Har bir qator kodda mukammallikka intilaman.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-gold">
+          <span>Loyihalarni ko'rish</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span><span class="stat-label">Loyiha</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span><span class="stat-label">Yil tajriba</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span><span class="stat-label">Mijoz</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrapper">
+        <div class="avatar-ring"></div>
+        <div class="avatar-ring ring-b"></div>
+        <div class="avatar-glow"></div>
+        <div class="avatar">
+          <div class="avatar-inner">
+            <div class="avatar-code">
+              <span class="code-line"><span class="kw">const</span> sardor = {</span>
+              <span class="code-line">&nbsp;&nbsp;role: <span class="str">'Developer'</span>,</span>
+              <span class="code-line">&nbsp;&nbsp;passion: <span class="str">'Code'</span>,</span>
+              <span class="code-line">&nbsp;&nbsp;coffee: <span class="num">∞</span></span>
+              <span class="code-line">}</span>
+            </div>
+          </div>
+        </div>
+        <div class="floating-tag tag-react">⚛ React</div>
+        <div class="floating-tag tag-node">⬡ Node.js</div>
+        <div class="floating-tag tag-sql">🗄 SQL</div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-tag">✦ Men haqimda</div>
+      <h2 class="section-title">Kim men?</h2>
+
+      <div class="about-grid">
+        <div class="about-card glass-card">
+          <div class="about-icon">🚀</div>
+          <h3>Innovator</h3>
+          <p>Har doim yangi texnologiyalar va yondashuv usullarini o'rganib, zamonaviy yechimlar yarataman.</p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon">🎨</div>
+          <h3>Dizayner</h3>
+          <p>Faqat kod yozmayman — foydalanuvchi uchun qulay va ko'zni quvontiruvchi interfeyslar yarataman.</p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon">⚡</div>
+          <h3>Tezkor</h3>
+          <p>Muddatlarni doim bajaraman. Sifat bilan tezlikni uyg'unlashtirgan ishlab chiquvchi.</p>
+        </div>
+        <div class="about-text">
+          <p>
+            Men <strong>Sardor Toshmatov</strong> — Toshkentlik full-stack dasturchi. 
+            5 yildan ortiq tajribam davomida 50+ loyihalar ustida ishladim. 
+            Frontend'dan backend'gacha, mobil ilovalardan ma'lumotlar bazasigacha — 
+            hamma narsani qilaolaman.
+          </p>
+          <p>
+            Mening ishim — texnologiya va san'atni birlashtirish. Har bir loyiha — bu yangi asar.
+          </p>
+          <div class="about-badges">
+            <span class="badge">💡 Problem Solver</span>
+            <span class="badge">🌍 Remote Ready</span>
+            <span class="badge">🤝 Team Player</span>
+            <span class="badge">📚 Lifelong Learner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-tag">✦ Ko'nikmalar</div>
+      <h2 class="section-title">Nima bilaman?</h2>
+
+      <div class="skills-grid">
+        <div class="skill-category glass-card">
+          <h3 class="skill-cat-title">🎨 Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>React / Next.js</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>TypeScript</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML / CSS</span><span class="skill-pct">98%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="98"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Vue.js</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <h3 class="skill-cat-title">⚙️ Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>Node.js / Express</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Python / Django</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>PostgreSQL / MongoDB</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>REST / GraphQL</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <h3 class="skill-cat-title">🛠 DevOps & Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info"><span>Docker / Kubernetes</span><span class="skill-pct">78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>AWS / GCP</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Git / GitHub</span><span class="skill-pct">97%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="97"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Figma / Design</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Icons -->
+      <div class="tech-icons">
+        <div class="tech-icon" title="React">⚛</div>
+        <div class="tech-icon" title="Node.js">⬡</div>
+        <div class="tech-icon" title="Python">🐍</div>
+        <div class="tech-icon" title="TypeScript">𝙏𝙎</div>
+        <div class="tech-icon" title="Docker">🐳</div>
+        <div class="tech-icon" title="AWS">☁</div>
+        <div class="tech-icon" title="PostgreSQL">🐘</div>
+        <div class="tech-icon" title="Git">⑂</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-tag">✦ Loyihalar</div>
+      <h2 class="section-title">Ishlarim</h2>
+
+      <div class="filter-btns">
+        <button class="filter-btn active" data-filter="all">Hammasi</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card glass-card" data-category="web">
+          <div class="project-visual pv-1">
+            <div class="pv-mockup">
+              <div class="pv-bar"><span></span><span></span><span></span></div>
+              <div class="pv-screen">
+                <div class="pv-nav"></div>
+                <div class="pv-hero"></div>
+                <div class="pv-cards">
+                  <div class="pv-card"></div>
+                  <div class="pv-card"></div>
+                  <div class="pv-card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">React</span><span class="ptag">Node.js</span><span class="ptag">MongoDB</span></div>
+            <h3>E-Commerce Platform</h3>
+            <p>To'liq funksional onlayn do'kon. To'lov tizimi, admin panel va real-time analytics.</p>
+            <div class="project-links">
+              <a href="#" class="plink plink-live">🌐 Ko'rish</a>
+              <a href="#" class="plink plink-code">⌨ Kod</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-category="mobile">
+          <div class="project-visual pv-2">
+            <div class="pv-phone">
+              <div class="pv-phone-screen">
+                <div class="pv-ph-header"></div>
+                <div class="pv-ph-chart"></div>
+                <div class="pv-ph-list">
+                  <div class="pv-ph-row"></div>
+                  <div class="pv-ph-row"></div>
+                  <div class="pv-ph-row"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">React Native</span><span class="ptag">Firebase</span></div>
+            <h3>Finance Tracker App</h3>
+            <p>Shaxsiy moliya boshqaruv ilovasi. Xarajatlar, daromadlar va statistika.</p>
+            <div class="project-links">
+              <a href="#" class="plink plink-live">📱 App Store</a>
+              <a href="#" class="plink plink-code">⌨ Kod</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-category="web">
+          <div class="project-visual pv-3">
+            <div class="pv-dashboard">
+              <div class="pv-d-sidebar">
+                <div class="pv-d-item"></div>
+                <div class="pv-d-item"></div>
+                <div class="pv-d-item active"></div>
+                <div class="pv-d-item"></div>
+              </div>
+              <div class="pv-d-main">
+                <div class="pv-d-stats">
+                  <div class="pv-d-stat"></div>
+                  <div class="pv-d-stat"></div>
+                  <div class="pv-d-stat"></div>
+                </div>
+                <div class="pv-d-chart"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">Next.js</span><span class="ptag">PostgreSQL</span><span class="ptag">Chart.js</span></div>
+            <h3>Analytics Dashboard</h3>
+            <p>Real-time ma'lumotlar vizualizatsiyasi. 1M+ foydalanuvchi uchun optimallashtirilgan.</p>
+            <div class="project-links">
+              <a href="#" class="plink plink-live">🌐 Demo</a>
+              <a href="#" class="plink plink-code">⌨ Kod</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-category="design">
+          <div class="project-visual pv-4">
+            <div class="pv-design">
+              <div class="pv-ds-color c1"></div>
+              <div class="pv-ds-color c2"></div>
+              <div class="pv-ds-color c3"></div>
+              <div class="pv-ds-type">Aa</div>
+              <div class="pv-ds-comp">
+                <div class="pv-ds-btn"></div>
+                <div class="pv-ds-input"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">Figma</span><span class="ptag">UI/UX</span></div>
+            <h3>Design System</h3>
+            <p>Korporativ dizayn tizimi. 200+ komponent, dark/light rejimlar.</p>
+            <div class="project-links">
+              <a href="#" class="plink plink-live">🎨 Figma</a>
+              <a href="#" class="plink plink-code">📄 Hujjat</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-category="web">
+          <div class="project-visual pv-5">
+            <div class="pv-chat">
+              <div class="pv-chat-msg right"><div class="pv-msg-bubble"></div></div>
+              <div class="pv-chat-msg left"><div class="pv-msg-bubble"></div></div>
+              <div class="pv-chat-msg right"><div class="pv-msg-bubble short"></div></div>
+              <div class="pv-typing"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">Socket.io</span><span class="ptag">React</span><span class="ptag">Redis</span></div>
+            <h3>Real-time Chat App</h3>
+            <p>Real vaqtli chat platformasi. 10,000+ bir vaqtdagi foydalanuvchi.</p>
+            <div class="project-links">
+              <a href="#" class="plink plink-live">🌐 Ko'rish</a>
+              <a href="#" class="plink plink-code">⌨ Kod</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card" data-category="mobile">
+          <div class="project-visual pv-6">
+            <div class="pv-map">
+              <div class="pv-map-grid"></div>
+              <div class="pv-map-pin pin-1">📍</div>
+              <div class="pv-map-pin pin-2">📍</div>
+              <div class="pv-map-route"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span class="ptag">Flutter</span><span class="ptag">Google Maps</span></div>
+            <h3>Delivery Tracking</html>
+            <p>Yetkazib berish kuzatuv ilovasi. GPS tracking va push notifications.</p>
+            <div class="project-links">
+              <a href="#" class="plink plink-live">📱 Ko'rish</a>
+              <a href="#" class="plink plink-code">⌨ Kod</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-tag">✦ Fikrlar</div>
+      <h2 class="section-title">Mijozlar nima deydi?</h2>
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card glass-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"Sardor bilan ishlash juda yoqimli edi. Loyiha muddatidan oldin va kutganimdan ham yaxshi yakunlandi!"</p>
+          <div class="t-author">
+            <div class="t-avatar t-av-1">A</div>
+            <div><strong>Alisher Rahimov</strong><span>CEO, TechStart UZ</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"Ajoyib dasturchi! Kodni toza yozadi, kommunikatsiya a'lo darajada. Tavsiya qilaman!"</p>
+          <div class="t-author">
+            <div class="t-avatar t-av-2">M</div>
+            <div><strong>Malika Yusupova</strong><span>Product Manager, Uzum</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card glass-card">
+          <div class="t-stars">★★★★★</div>
+          <p>"Murakkab backend arxitekturasini zo'r tashkil etdi. Scalable va tez tizim qurdi."</p>
+          <div class="t-author">
+            <div class="t-avatar t-av-3">B</div>
+            <div><strong>Bobur Nazarov</strong><span>CTO, FinTech Solutions</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-tag">✦ Aloqa</div>
+      <h2 class="section-title">Bog'laning</h2>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Loyihangiz bormi? <span class="gold-gradient">Gaplashaylik!</span></h3>
+          <p>Yangi loyiha, g'oya yoki hamkorlik uchun men bilan bog'laning. 24 soat ichida javob beraman.</p>
+          <div class="contact-items">
+            <a href="mailto:sardor@example.com" class="contact-item glass-card">
+              <div class="ci-icon">✉</div>
+              <div>
+                <strong>Email</strong>
+                <span>sardor@example.com</span>
+              </div>
+            </a>
+            <a href="tel:+998901234567" class="contact-item glass-card">
+              <div class="ci-icon">📞</div>
+              <div>
+                <strong>Telefon</strong>
+                <span>+998 90 123 45 67</span>
+              </div>
+            </a>
+            <a href="#" class="contact-item glass-card">
+              <div class="ci-icon">💬</div>
+              <div>
+                <strong>Telegram</strong>
+                <span>@sardor_dev</span>
+              </div>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.73.084-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.605-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+            <a href="#" class="social-btn" title="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social-btn" title="Twitter/X">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contactForm">
+          <div class="form-group">
+            <label for="name">Ismingiz</label>
+            <input type="text" id="name" placeholder="Sardor Toshmatov" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="sardor@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Mavzu</label>
+            <input type="text" id="subject" placeholder="Loyiha haqida..." required />
+          </div>
+          <div class="form-group">
+            <label for="message">Xabar</label>
+            <textarea id="message" rows="4" placeholder="Loyihangiz haqida to'liqroq yozing..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full" id="submitBtn">
+            <span>Xabar yuborish</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <span>✓</span> Xabaringiz muvaffaqiyatli yuborildi!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">SARDOR</span>
+          <span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">© 2026 Sardor Toshmatov. Barcha huquqlar himoyalangan.</p>
+        <p class="footer-made">Muhabbat va ☕ bilan yaratilgan</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="canvas.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
